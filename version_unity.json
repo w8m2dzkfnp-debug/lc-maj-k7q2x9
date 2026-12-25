@@ -1,24 +1,46 @@
 {
- "version": "1.10",
- "nouveautes": "Nouvelle icône, page de crédits, ton lac affiché sur Discord. Corrigé : le tonnerre qui se coupait, des canots posés dans le sable, les mains des autres joueurs et la traînée de la canne.",
+ "version": "1.11",
+ "nouveautes": "Nouveau mode : la pêche au crabe en Alaska ! Trois crabiers, casiers, grue du port, boutique, baleines, tempêtes, et jusqu'à 4 bateaux en ligne. Corrigé aussi : reflets sur l'eau et scintillement au loin.",
  "page": "https://catfishgames-studio.itch.io/lac-cartoon",
  "patchs": [
   {
+   "de": "1.10",
+   "plateforme": "mac",
+   "sha256": "8d0202bfe70aab0b602cc7dcc35d1a2a18daebcd5a8a74b2c6a3fea198891ef8",
+   "taille": 2026760948,
+   "urls": [
+    "https://github.com/w8m2dzkfnp-debug/lc-maj-k7q2x9/releases/download/lc2-v1.11/lc2_mac_1.10_vers_1.11.maj.0",
+    "https://github.com/w8m2dzkfnp-debug/lc-maj-k7q2x9/releases/download/lc2-v1.11/lc2_mac_1.10_vers_1.11.maj.1"
+   ]
+  },
+  {
+   "de": "1.10",
+   "plateforme": "windows",
+   "sha256": "eda22d0ac86c8046e10488dbcaf32e26388931e41487d8ccb19bb4f6d7567bb5",
+   "taille": 2025341716,
+   "urls": [
+    "https://github.com/w8m2dzkfnp-debug/lc-maj-k7q2x9/releases/download/lc2-v1.11/lc2_windows_1.10_vers_1.11.maj.0",
+    "https://github.com/w8m2dzkfnp-debug/lc-maj-k7q2x9/releases/download/lc2-v1.11/lc2_windows_1.10_vers_1.11.maj.1"
+   ]
+  },
+  {
    "de": "1.9",
    "plateforme": "mac",
-   "sha256": "26a44231a664ef8d651cf6f54eed1162ff6dd6f42420ce1013dbc9b879828f8b",
-   "taille": 4609165,
+   "sha256": "551926a38b4f47afc07c62e906217d0d68ba5bf60bf0b51286b5417af0a251cb",
+   "taille": 2030403021,
    "urls": [
-    "https://github.com/w8m2dzkfnp-debug/lc-maj-k7q2x9/releases/download/lc2-v1.10/lc2_mac_1.9_vers_1.10.maj.0"
+    "https://github.com/w8m2dzkfnp-debug/lc-maj-k7q2x9/releases/download/lc2-v1.11/lc2_mac_1.9_vers_1.11.maj.0",
+    "https://github.com/w8m2dzkfnp-debug/lc-maj-k7q2x9/releases/download/lc2-v1.11/lc2_mac_1.9_vers_1.11.maj.1"
    ]
   },
   {
    "de": "1.9",
    "plateforme": "windows",
-   "sha256": "d5d60b73e67466dc5e7c94d6565747201ece89c643373e7ffdfb72b1993fdf45",
-   "taille": 3366280,
+   "sha256": "1101fe3980ccf1c09c4ce037a8d92e6ada551a20f19b4907a4b4cbc5dd731858",
+   "taille": 2027739266,
    "urls": [
-    "https://github.com/w8m2dzkfnp-debug/lc-maj-k7q2x9/releases/download/lc2-v1.10/lc2_windows_1.9_vers_1.10.maj.0"
+    "https://github.com/w8m2dzkfnp-debug/lc-maj-k7q2x9/releases/download/lc2-v1.11/lc2_windows_1.9_vers_1.11.maj.0",
+    "https://github.com/w8m2dzkfnp-debug/lc-maj-k7q2x9/releases/download/lc2-v1.11/lc2_windows_1.9_vers_1.11.maj.1"
    ]
   }
  ]
