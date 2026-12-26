@@ -1,8 +1,26 @@
 {
- "version": "1.12",
- "nouveautes": "Pêche au crabe : le menu Échap permet maintenant de régler la sensibilité de la souris, les graphismes et le volume, comme dans les lacs.",
+ "version": "1.13",
+ "nouveautes": "Le reflet de la ville du Lac Cartoon ne clignote presque plus, les baleines sont bien posées dans l'eau, les lacs sont un peu plus fluides, et le menu Échap a une option V-Sync.",
  "page": "https://catfishgames-studio.itch.io/lac-cartoon",
  "patchs": [
+  {
+   "de": "1.12",
+   "plateforme": "mac",
+   "sha256": "9eada1c638bdc6467e464bf18f6a084a69a977500d6d8c8a96b7504c834abb39",
+   "taille": 513808,
+   "urls": [
+    "https://github.com/w8m2dzkfnp-debug/lc-maj-k7q2x9/releases/download/lc2-v1.13/lc2_mac_1.12_vers_1.13.maj.0"
+   ]
+  },
+  {
+   "de": "1.12",
+   "plateforme": "windows",
+   "sha256": "577c62397d46a56ee419506e48fb4a1b8ee0abfccfcd06d253ba05db585dbfd1",
+   "taille": 517305,
+   "urls": [
+    "https://github.com/w8m2dzkfnp-debug/lc-maj-k7q2x9/releases/download/lc2-v1.13/lc2_windows_1.12_vers_1.13.maj.0"
+   ]
+  },
   {
    "de": "1.11",
    "plateforme": "mac",
