@@ -1,46 +1,64 @@
 {
- "version": "1.11",
- "nouveautes": "Nouveau mode : la pêche au crabe en Alaska ! Trois crabiers, casiers, grue du port, boutique, baleines, tempêtes, et jusqu'à 4 bateaux en ligne. Corrigé aussi : reflets sur l'eau et scintillement au loin.",
+ "version": "1.12",
+ "nouveautes": "Pêche au crabe : le menu Échap permet maintenant de régler la sensibilité de la souris, les graphismes et le volume, comme dans les lacs.",
  "page": "https://catfishgames-studio.itch.io/lac-cartoon",
  "patchs": [
   {
+   "de": "1.11",
+   "plateforme": "mac",
+   "sha256": "e576391dc015a7e43dac20a6c8cdd52eaab494c79bd0da3fa144a8474cd485a3",
+   "taille": 508645,
+   "urls": [
+    "https://github.com/w8m2dzkfnp-debug/lc-maj-k7q2x9/releases/download/lc2-v1.12/lc2_mac_1.11_vers_1.12.maj.0"
+   ]
+  },
+  {
+   "de": "1.11",
+   "plateforme": "windows",
+   "sha256": "cb4acb4a30b2027547761e7d7dcd772cf7a8db1c3e73e34858311b9d7343ddd0",
+   "taille": 471760,
+   "urls": [
+    "https://github.com/w8m2dzkfnp-debug/lc-maj-k7q2x9/releases/download/lc2-v1.12/lc2_windows_1.11_vers_1.12.maj.0"
+   ]
+  },
+  {
    "de": "1.10",
    "plateforme": "mac",
-   "sha256": "8d0202bfe70aab0b602cc7dcc35d1a2a18daebcd5a8a74b2c6a3fea198891ef8",
-   "taille": 2026760948,
+   "sha256": "fdb7399d993fbbf86f253f2852590067c05517dcbf2f5c7d8e67d4b599f3e431",
+   "taille": 2026734771,
    "urls": [
-    "https://github.com/w8m2dzkfnp-debug/lc-maj-k7q2x9/releases/download/lc2-v1.11/lc2_mac_1.10_vers_1.11.maj.0",
-    "https://github.com/w8m2dzkfnp-debug/lc-maj-k7q2x9/releases/download/lc2-v1.11/lc2_mac_1.10_vers_1.11.maj.1"
+    "https://github.com/w8m2dzkfnp-debug/lc-maj-k7q2x9/releases/download/lc2-v1.12/lc2_mac_1.10_vers_1.12.maj.0",
+    "https://github.com/w8m2dzkfnp-debug/lc-maj-k7q2x9/releases/download/lc2-v1.12/lc2_mac_1.10_vers_1.12.maj.1"
    ]
   },
   {
    "de": "1.10",
    "plateforme": "windows",
-   "sha256": "eda22d0ac86c8046e10488dbcaf32e26388931e41487d8ccb19bb4f6d7567bb5",
-   "taille": 2025341716,
+   "sha256": "f3d88ee3ac435a9a52e70301b5b4bcad0357d2c3956631134f791cae37439f08",
+   "taille": 2025342495,
    "urls": [
-    "https://github.com/w8m2dzkfnp-debug/lc-maj-k7q2x9/releases/download/lc2-v1.11/lc2_windows_1.10_vers_1.11.maj.0",
-    "https://github.com/w8m2dzkfnp-debug/lc-maj-k7q2x9/releases/download/lc2-v1.11/lc2_windows_1.10_vers_1.11.maj.1"
+    "https://github.com/w8m2dzkfnp-debug/lc-maj-k7q2x9/releases/download/lc2-v1.12/lc2_windows_1.10_vers_1.12.maj.0",
+    "https://github.com/w8m2dzkfnp-debug/lc-maj-k7q2x9/releases/download/lc2-v1.12/lc2_windows_1.10_vers_1.12.maj.1"
    ]
   },
   {
    "de": "1.9",
    "plateforme": "mac",
-   "sha256": "551926a38b4f47afc07c62e906217d0d68ba5bf60bf0b51286b5417af0a251cb",
-   "taille": 2030403021,
+   "sha256": "ed047716e6aacd6a6b370b5212bd4b40ea3a242d00ba964eaf815db1e171bf3f",
+   "taille": 2030388357,
    "urls": [
-    "https://github.com/w8m2dzkfnp-debug/lc-maj-k7q2x9/releases/download/lc2-v1.11/lc2_mac_1.9_vers_1.11.maj.0",
-    "https://github.com/w8m2dzkfnp-debug/lc-maj-k7q2x9/releases/download/lc2-v1.11/lc2_mac_1.9_vers_1.11.maj.1"
+    "https://github.com/w8m2dzkfnp-debug/lc-maj-k7q2x9/releases/download/lc2-v1.12/lc2_mac_1.9_vers_1.12.maj.0",
+    "https://github.com/w8m2dzkfnp-debug/lc-maj-k7q2x9/releases/download/lc2-v1.12/lc2_mac_1.9_vers_1.12.maj.1"
    ]
   },
   {
    "de": "1.9",
    "plateforme": "windows",
-   "sha256": "1101fe3980ccf1c09c4ce037a8d92e6ada551a20f19b4907a4b4cbc5dd731858",
-   "taille": 2027739266,
+   "sha256": "8e820b2fd3d38c13f96d8f5cba75dc97d9fb70cbd9773abe2ad0344de4171e5e",
+   "taille": 2027738089,
    "urls": [
-    "https://github.com/w8m2dzkfnp-debug/lc-maj-k7q2x9/releases/download/lc2-v1.11/lc2_windows_1.9_vers_1.11.maj.0",
-    "https://github.com/w8m2dzkfnp-debug/lc-maj-k7q2x9/releases/download/lc2-v1.11/lc2_windows_1.9_vers_1.11.maj.1"
+    "https://github.com/w8m2dzkfnp-debug/lc-maj-k7q2x9/releases/download/lc2-v1.12/lc2_windows_1.9_vers_1.12.maj.0",
+    "https://github.com/w8m2dzkfnp-debug/lc-maj-k7q2x9/releases/download/lc2-v1.12/lc2_windows_1.9_vers_1.12.maj.1"
    ]
   }
  ]
