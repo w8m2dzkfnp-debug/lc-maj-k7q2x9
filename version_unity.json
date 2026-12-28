@@ -1,8 +1,26 @@
 {
- "version": "1.15",
- "nouveautes": "Les poissons jusqu'à 2 m, comme la morue, se tiennent maintenant bien droits dans la main. Sur Windows, les prochaines mises à jour s'installeront aussi quand le dossier du jeu est protégé.",
+ "version": "1.16",
+ "nouveautes": "Les gros poissons : la vue change et tu vois ton personnage les tenir à deux mains, en vraie taille. Les poissons bougent dans ses mains. Les autres pendent bien droits au bout du bras.",
  "page": "https://catfishgames-studio.itch.io/lac-cartoon",
  "patchs": [
+  {
+   "de": "1.15",
+   "plateforme": "mac",
+   "sha256": "22f40e2e9ee72538f862012acc4ebe8b0d822c1cf7f06662b00393f6e83855be",
+   "taille": 1654800,
+   "urls": [
+    "https://github.com/w8m2dzkfnp-debug/lc-maj-k7q2x9/releases/download/lc2-v1.16/lc2_mac_1.15_vers_1.16.maj.0"
+   ]
+  },
+  {
+   "de": "1.15",
+   "plateforme": "windows",
+   "sha256": "b5003105b845b65167bc0a4a903db9dc5a163c248b555cdf9fec2520dba2655a",
+   "taille": 2136316,
+   "urls": [
+    "https://github.com/w8m2dzkfnp-debug/lc-maj-k7q2x9/releases/download/lc2-v1.16/lc2_windows_1.15_vers_1.16.maj.0"
+   ]
+  },
   {
    "de": "1.14",
    "plateforme": "mac",
