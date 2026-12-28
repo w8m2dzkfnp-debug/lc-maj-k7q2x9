@@ -1,8 +1,26 @@
 {
- "version": "1.14",
- "nouveautes": "Nouvelle carte de surfcasting aux Îles-de-la-Madeleine (niveau 20) : grandes vagues, quai, pêcheurs, crabes, coquillages, algues et 12 poissons, dont de très gros. Dans tous les lacs, la canne est plus souple et les gros poissons sautent et tournent mieux.",
+ "version": "1.15",
+ "nouveautes": "Les poissons jusqu'à 2 m, comme la morue, se tiennent maintenant bien droits dans la main. Sur Windows, les prochaines mises à jour s'installeront aussi quand le dossier du jeu est protégé.",
  "page": "https://catfishgames-studio.itch.io/lac-cartoon",
  "patchs": [
+  {
+   "de": "1.14",
+   "plateforme": "mac",
+   "sha256": "e2319f3be65adf283035846c662b3c80bc5df4cc9c961ae48e40fa1899d08626",
+   "taille": 545887,
+   "urls": [
+    "https://github.com/w8m2dzkfnp-debug/lc-maj-k7q2x9/releases/download/lc2-v1.15/lc2_mac_1.14_vers_1.15.maj.0"
+   ]
+  },
+  {
+   "de": "1.14",
+   "plateforme": "windows",
+   "sha256": "2c4f3a768cb18507d4bb7009e506791978c85424412671279c27aea7c4324aae",
+   "taille": 821845,
+   "urls": [
+    "https://github.com/w8m2dzkfnp-debug/lc-maj-k7q2x9/releases/download/lc2-v1.15/lc2_windows_1.14_vers_1.15.maj.0"
+   ]
+  },
   {
    "de": "1.13",
    "plateforme": "mac",
