@@ -1,8 +1,26 @@
 {
- "version": "1.13",
- "nouveautes": "Le reflet de la ville du Lac Cartoon ne clignote presque plus, les baleines sont bien posées dans l'eau, les lacs sont un peu plus fluides, et le menu Échap a une option V-Sync.",
+ "version": "1.14",
+ "nouveautes": "Nouvelle carte de surfcasting aux Îles-de-la-Madeleine (niveau 20) : grandes vagues, quai, pêcheurs, crabes, coquillages, algues et 12 poissons, dont de très gros. Dans tous les lacs, la canne est plus souple et les gros poissons sautent et tournent mieux.",
  "page": "https://catfishgames-studio.itch.io/lac-cartoon",
  "patchs": [
+  {
+   "de": "1.13",
+   "plateforme": "mac",
+   "sha256": "326a73e292ee6292269a26115f8876e16eece1a1f821573526865421f2517b82",
+   "taille": 468303915,
+   "urls": [
+    "https://github.com/w8m2dzkfnp-debug/lc-maj-k7q2x9/releases/download/lc2-v1.14/lc2_mac_1.13_vers_1.14.maj.0"
+   ]
+  },
+  {
+   "de": "1.13",
+   "plateforme": "windows",
+   "sha256": "86f8bdcfe55009f6f843190047f7e7d4e57c93bef32ad6df44104035d951dd57",
+   "taille": 452592828,
+   "urls": [
+    "https://github.com/w8m2dzkfnp-debug/lc-maj-k7q2x9/releases/download/lc2-v1.14/lc2_windows_1.13_vers_1.14.maj.0"
+   ]
+  },
   {
    "de": "1.12",
    "plateforme": "mac",
