@@ -1,8 +1,26 @@
 {
- "version": "1.16",
- "nouveautes": "Les gros poissons : la vue change et tu vois ton personnage les tenir à deux mains, en vraie taille. Les poissons bougent dans ses mains. Les autres pendent bien droits au bout du bras.",
+ "version": "1.17",
+ "nouveautes": "Les prises refaites : les mains suivent le poisson quand il bouge. Les très gros poissons sont présentés à genoux, ou pendus à la potence à La Grande Mer. Crabe : le port est abrité des grosses vagues, l'eau passe par-dessus bord, coule sur le pont et s'en va peu à peu, plus jamais par le plancher ni dans la cabine, et plus de tracés blancs sur les vitres du capitaine. Les Égouts sont plus fluides. Aurore du Nord : plus de pièces noires qui traversent la coque.",
  "page": "https://catfishgames-studio.itch.io/lac-cartoon",
  "patchs": [
+  {
+   "de": "1.16",
+   "plateforme": "mac",
+   "sha256": "cc806650478fc95993ed8ad6457745046a43ed8e9de31302442c4225ae2f1dd4",
+   "taille": 21417754,
+   "urls": [
+    "https://github.com/w8m2dzkfnp-debug/lc-maj-k7q2x9/releases/download/lc2-v1.17/lc2_mac_1.16_vers_1.17.maj.0"
+   ]
+  },
+  {
+   "de": "1.16",
+   "plateforme": "windows",
+   "sha256": "2beb1d2041765554c37b5a2ee4c39957fb7db370168af245101745d1940dc2a0",
+   "taille": 21377959,
+   "urls": [
+    "https://github.com/w8m2dzkfnp-debug/lc-maj-k7q2x9/releases/download/lc2-v1.17/lc2_windows_1.16_vers_1.17.maj.0"
+   ]
+  },
   {
    "de": "1.15",
    "plateforme": "mac",
