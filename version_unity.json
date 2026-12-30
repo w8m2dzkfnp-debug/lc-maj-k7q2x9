@@ -1,8 +1,26 @@
 {
- "version": "1.18",
- "nouveautes": "48 nouveaux appâts et leurres (dont de gros vifs et beaucoup pour la mer) et 6 cannes à coup, sans moulinet. À plusieurs en bateau : les passagers peuvent se lever (F), marcher et pêcher ; tout le monde se sert des porte-cannes (touches 1 à 8) et voit les cannes des amis. Les amis tiennent bien leur canne, le volant et leurs poissons, et leur fil est plus fin. La force de la canne compte vraiment. Manettes du bateau de mer bien fixées, image nette quand on mouline vite, glace retirée de la plage de La Grande Mer.",
+ "version": "1.19",
+ "nouveautes": "Nouvelles mains plus vraies, doigts qui tiennent mieux la canne et les gros poissons, nouvelle jauge de tension.",
  "page": "https://catfishgames-studio.itch.io/lac-cartoon",
  "patchs": [
+  {
+   "de": "1.18",
+   "plateforme": "mac",
+   "sha256": "f67860766365a366b057bc5c2dcbb467029a23e81693ee6df2b360a26c9dfbd1",
+   "taille": 54328484,
+   "urls": [
+    "https://github.com/w8m2dzkfnp-debug/lc-maj-k7q2x9/releases/download/lc2-v1.19/lc2_mac_1.18_vers_1.19.maj.0"
+   ]
+  },
+  {
+   "de": "1.18",
+   "plateforme": "windows",
+   "sha256": "33d362e1f5c8b2674dadd705f7b8a314bbd1a71098604f6482990c7250b6b114",
+   "taille": 54286531,
+   "urls": [
+    "https://github.com/w8m2dzkfnp-debug/lc-maj-k7q2x9/releases/download/lc2-v1.19/lc2_windows_1.18_vers_1.19.maj.0"
+   ]
+  },
   {
    "de": "1.17",
    "plateforme": "mac",
