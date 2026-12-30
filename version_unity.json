@@ -1,8 +1,26 @@
 {
- "version": "1.17",
- "nouveautes": "Les prises refaites : les mains suivent le poisson quand il bouge. Les très gros poissons sont présentés à genoux, ou pendus à la potence à La Grande Mer. Crabe : le port est abrité des grosses vagues, l'eau passe par-dessus bord, coule sur le pont et s'en va peu à peu, plus jamais par le plancher ni dans la cabine, et plus de tracés blancs sur les vitres du capitaine. Les Égouts sont plus fluides. Aurore du Nord : plus de pièces noires qui traversent la coque.",
+ "version": "1.18",
+ "nouveautes": "48 nouveaux appâts et leurres (dont de gros vifs et beaucoup pour la mer) et 6 cannes à coup, sans moulinet. À plusieurs en bateau : les passagers peuvent se lever (F), marcher et pêcher ; tout le monde se sert des porte-cannes (touches 1 à 8) et voit les cannes des amis. Les amis tiennent bien leur canne, le volant et leurs poissons, et leur fil est plus fin. La force de la canne compte vraiment. Manettes du bateau de mer bien fixées, image nette quand on mouline vite, glace retirée de la plage de La Grande Mer.",
  "page": "https://catfishgames-studio.itch.io/lac-cartoon",
  "patchs": [
+  {
+   "de": "1.17",
+   "plateforme": "mac",
+   "sha256": "1967491df7db67cf0315cdd5102e571a683ef6786ed112c1d6cb6fe392fa6927",
+   "taille": 198943022,
+   "urls": [
+    "https://github.com/w8m2dzkfnp-debug/lc-maj-k7q2x9/releases/download/lc2-v1.18/lc2_mac_1.17_vers_1.18.maj.0"
+   ]
+  },
+  {
+   "de": "1.17",
+   "plateforme": "windows",
+   "sha256": "fd732bac1700d18e7468083d21f9cebcb3e4c465c0a12a4ec52022f0802360ec",
+   "taille": 198723119,
+   "urls": [
+    "https://github.com/w8m2dzkfnp-debug/lc-maj-k7q2x9/releases/download/lc2-v1.18/lc2_windows_1.17_vers_1.18.maj.0"
+   ]
+  },
   {
    "de": "1.16",
    "plateforme": "mac",
