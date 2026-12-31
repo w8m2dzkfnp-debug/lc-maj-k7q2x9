@@ -1,8 +1,26 @@
 {
- "version": "1.19",
- "nouveautes": "Nouvelles mains plus vraies, doigts qui tiennent mieux la canne et les gros poissons, nouvelle jauge de tension.",
+ "version": "1.20",
+ "nouveautes": "Les poissons mordent à des moments variés, les float tubes des Égouts reculent et tournent, porte-cannes à la manette avec L1, eau plus stable dans les lacs cartoon.",
  "page": "https://catfishgames-studio.itch.io/lac-cartoon",
  "patchs": [
+  {
+   "de": "1.19",
+   "plateforme": "mac",
+   "sha256": "f1e99b7013eabeb8c95c84c0f65d534ea63dec3d2fce1d7701db8f6cf3a3a009",
+   "taille": 540235,
+   "urls": [
+    "https://github.com/w8m2dzkfnp-debug/lc-maj-k7q2x9/releases/download/lc2-v1.20/lc2_mac_1.19_vers_1.20.maj.0"
+   ]
+  },
+  {
+   "de": "1.19",
+   "plateforme": "windows",
+   "sha256": "0baebdc9ec7c422eca51dcdb8f4b8b9d208b53c046bec4a8660e1e4bd93c9191",
+   "taille": 538905,
+   "urls": [
+    "https://github.com/w8m2dzkfnp-debug/lc-maj-k7q2x9/releases/download/lc2-v1.20/lc2_windows_1.19_vers_1.20.maj.0"
+   ]
+  },
   {
    "de": "1.18",
    "plateforme": "mac",
