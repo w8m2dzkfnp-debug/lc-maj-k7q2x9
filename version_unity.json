@@ -1,8 +1,30 @@
 {
- "version": "1.20",
- "nouveautes": "Les poissons mordent à des moments variés, les float tubes des Égouts reculent et tournent, porte-cannes à la manette avec L1, eau plus stable dans les lacs cartoon.",
+ "version": "1.22",
+ "nouveautes": "Tous les poissons ont été refaits : 160 poissons sculptés, avec les nageoires, la bouche et les branchies qui bougent. Les appâts vivants sont refaits et bougent dans la boutique. Peau gluante et luisante sur le poisson tenu. Bruits de pas selon le sol. Nouveau réglage pour les sons ambiants. Moteur un peu plus fort sur La Grande Mer. Le bras de votre ami reste le long du corps quand il n'a pas de canne. La canne à coup ne fait plus de bruit de moulinet.",
  "page": "https://catfishgames-studio.itch.io/lac-cartoon",
  "patchs": [
+  {
+   "de": "1.20",
+   "plateforme": "mac",
+   "sha256": "0812d08b15d03141846251de49538ef43eac7c1ce45d1317374c011e55b4fea1",
+   "taille": 5335734508,
+   "urls": [
+    "https://github.com/w8m2dzkfnp-debug/lc-maj-k7q2x9/releases/download/lc2-v1.22/lc2_mac_1.20_vers_1.22.maj.0",
+    "https://github.com/w8m2dzkfnp-debug/lc-maj-k7q2x9/releases/download/lc2-v1.22/lc2_mac_1.20_vers_1.22.maj.1",
+    "https://github.com/w8m2dzkfnp-debug/lc-maj-k7q2x9/releases/download/lc2-v1.22/lc2_mac_1.20_vers_1.22.maj.2"
+   ]
+  },
+  {
+   "de": "1.20",
+   "plateforme": "windows",
+   "sha256": "95c8afd5cc11ec36b033edacbb45f53c23c485a07b5dd4331207afa74ee02537",
+   "taille": 5319464617,
+   "urls": [
+    "https://github.com/w8m2dzkfnp-debug/lc-maj-k7q2x9/releases/download/lc2-v1.22/lc2_windows_1.20_vers_1.22.maj.0",
+    "https://github.com/w8m2dzkfnp-debug/lc-maj-k7q2x9/releases/download/lc2-v1.22/lc2_windows_1.20_vers_1.22.maj.1",
+    "https://github.com/w8m2dzkfnp-debug/lc-maj-k7q2x9/releases/download/lc2-v1.22/lc2_windows_1.20_vers_1.22.maj.2"
+   ]
+  },
   {
    "de": "1.19",
    "plateforme": "mac",
