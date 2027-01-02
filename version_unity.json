@@ -1,8 +1,26 @@
 {
- "version": "1.22",
- "nouveautes": "Tous les poissons ont été refaits : 160 poissons sculptés, avec les nageoires, la bouche et les branchies qui bougent. Les appâts vivants sont refaits et bougent dans la boutique. Peau gluante et luisante sur le poisson tenu. Bruits de pas selon le sol. Nouveau réglage pour les sons ambiants. Moteur un peu plus fort sur La Grande Mer. Le bras de votre ami reste le long du corps quand il n'a pas de canne. La canne à coup ne fait plus de bruit de moulinet.",
+ "version": "1.23",
+ "nouveautes": "Rivière Brune, 8 joueurs, traîne en canot, crabe amélioré. Tout le monde doit mettre à jour pour jouer ensemble.",
  "page": "https://catfishgames-studio.itch.io/lac-cartoon",
  "patchs": [
+  {
+   "de": "1.22",
+   "plateforme": "mac",
+   "sha256": "cd0099fa3c5dbbc5239bb6caac68d9fa3096985e38ed881392cbe9a734f099e6",
+   "taille": 877800192,
+   "urls": [
+    "https://github.com/w8m2dzkfnp-debug/lc-maj-k7q2x9/releases/download/lc2-v1.23/lc2_mac_1.22_vers_1.23.maj.0"
+   ]
+  },
+  {
+   "de": "1.22",
+   "plateforme": "windows",
+   "sha256": "f142a0588a4bf549c7599d6a05784dedc59b33f92a3c4740c686b692bfc09e9f",
+   "taille": 861857201,
+   "urls": [
+    "https://github.com/w8m2dzkfnp-debug/lc-maj-k7q2x9/releases/download/lc2-v1.23/lc2_windows_1.22_vers_1.23.maj.0"
+   ]
+  },
   {
    "de": "1.20",
    "plateforme": "mac",
